@@ -1,0 +1,16 @@
+# Only Cargo.toml, Cargo.lock, src/ and static/ are needed by the build.
+.git/
+.gitignore
+target/
+data/
+logs/
+.env
+docs/
+bench/
+deploy/
+tests/
+*.md
+*.log
+.DS_Store
+.vscode/
+.idea/

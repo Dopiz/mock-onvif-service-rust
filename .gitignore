@@ -1,0 +1,18 @@
+# Build output
+/target/
+
+# Runtime data and logs
+/data/
+/logs/
+*.log
+
+# Local settings
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
